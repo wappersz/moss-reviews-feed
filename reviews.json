@@ -2,11 +2,27 @@
  "business": {
   "name": "Moss Electrical",
   "average_rating": 4.800000190734863,
-  "total_review_count": 47,
+  "total_review_count": 48,
   "place_id": "ChIJoxWI9xttbkgRjxqW2eURFFo",
   "review_url": "https://search.google.com/local/writereview?placeid=ChIJoxWI9xttbkgRjxqW2eURFFo"
  },
  "reviews": [
+  {
+   "author": "Kieren Williams",
+   "author_photo": "https://lh3.googleusercontent.com/a/ACg8ocKF119-DGMT6ak_dL8afBhrzudOPhlJ812RTyDdZLhKuxRSUQ=s120-c-rp-mo-br100",
+   "stars": 5,
+   "text": "Very Friendly and knowledgeable staff. Went above and beyond to help. Excellent prices.",
+   "date_iso": "2026-11-07T08:07:18.129595Z",
+   "reply": "Thank you for your review. Appreciate it "
+  },
+  {
+   "author": "Callum Gnojek",
+   "author_photo": "https://lh3.googleusercontent.com/a/ACg8ocJyYzYzI1Wdf4b3EJ3Pd2tyf0YkRaGHPZha-SdjT-MjnK7qIQ=s120-c-rp-mo-br100",
+   "stars": 5,
+   "text": "Very friendly in store and extremely helpful also very polite, respectful and on time whenever having deliveries",
+   "date_iso": "2026-11-05T12:05:42.727388Z",
+   "reply": "Thank you for your kind review. "
+  },
   {
    "author": "Liam Bush",
    "author_photo": "https://lh3.googleusercontent.com/a/ACg8ocIBd4bHLMlhsgCNiesz7lazf8QJVWRAYOdVBMCiniZqZ7jzNA=s120-c-rp-mo-br100",
@@ -312,14 +328,6 @@
    "reply": "Thanks Tom, really appreciate the recommendation."
   },
   {
-   "author": "George Schofield",
-   "author_photo": "https://lh3.googleusercontent.com/a-/ALV-UjXCRnzzpDVp1iSwEZoGGxc9BUf4GZLzSRpmK4Ji_pror1D3WR7l=s120-c-rp-mo-br100",
-   "stars": 5,
-   "text": "Staff were amazing and helped me out massively! 100% would recommend \ud83d\ude0a",
-   "date_iso": "2021-07-12T21:31:28.890014Z",
-   "reply": "Thanks George, glad we could help you out. Cheers for the recommendation."
-  },
-  {
    "author": "ross williams",
    "author_photo": "https://lh3.googleusercontent.com/a/ACg8ocLexzoGNK_lg9lNErMbk6zkec9myxKVdPvw4ARy6-Ind9i4Cw=s120-c-rp-mo-br100",
    "stars": 5,
@@ -384,5 +392,5 @@
    "reply": null
   }
  ],
- "updated": "2026-11-02T08:47:41+00:00"
+ "updated": "2026-11-09T08:57:18+00:00"
 }
