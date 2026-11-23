@@ -2,11 +2,19 @@
  "business": {
   "name": "Moss Electrical",
   "average_rating": 4.800000190734863,
-  "total_review_count": 48,
+  "total_review_count": 49,
   "place_id": "ChIJoxWI9xttbkgRjxqW2eURFFo",
   "review_url": "https://search.google.com/local/writereview?placeid=ChIJoxWI9xttbkgRjxqW2eURFFo"
  },
  "reviews": [
+  {
+   "author": "Iwan-Thomas Bartle",
+   "author_photo": "https://lh3.googleusercontent.com/a/ACg8ocLCBrh-lhAAfs9P__iFCH7dWSnWINY9rxvfISpE7VebXn5vVw=s120-c-rp-mo-br100",
+   "stars": 5,
+   "text": "Always great service and friendly staff.",
+   "date_iso": "2026-11-16T12:27:17.331239Z",
+   "reply": "Thank you very much."
+  },
   {
    "author": "Kieren Williams",
    "author_photo": "https://lh3.googleusercontent.com/a/ACg8ocKF119-DGMT6ak_dL8afBhrzudOPhlJ812RTyDdZLhKuxRSUQ=s120-c-rp-mo-br100",
@@ -392,5 +400,5 @@
    "reply": null
   }
  ],
- "updated": "2026-11-09T08:57:18+00:00"
+ "updated": "2026-11-23T00:51:16+00:00"
 }
