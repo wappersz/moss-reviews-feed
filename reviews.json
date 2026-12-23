@@ -2,11 +2,35 @@
  "business": {
   "name": "Moss Electrical",
   "average_rating": 4.800000190734863,
-  "total_review_count": 50,
+  "total_review_count": 53,
   "place_id": "ChIJoxWI9xttbkgRjxqW2eURFFo",
   "review_url": "https://search.google.com/local/writereview?placeid=ChIJoxWI9xttbkgRjxqW2eURFFo"
  },
  "reviews": [
+  {
+   "author": "Steffan Higgins",
+   "author_photo": "https://lh3.googleusercontent.com/a/ACg8ocK5or0HiUplgHaJkq9VLfym41Gk49hodXJidW8JYVaTFt_RTw=s120-c-rp-mo-br100",
+   "stars": 5,
+   "text": "great delivery and good stock, always deliver on time",
+   "date_iso": "2026-12-22T11:39:21.900924Z",
+   "reply": "Thank you for your review."
+  },
+  {
+   "author": "Osian Fitzgerald-Davies",
+   "author_photo": "https://lh3.googleusercontent.com/a/ACg8ocLWlJ-R-ktCgPDai81_FPkkXIV8eFrBKkHt1a6eOqaH59iJsSk=s120-c-rp-mo-br100",
+   "stars": 5,
+   "text": "Great customer service",
+   "date_iso": "2026-12-22T11:37:41.565334Z",
+   "reply": "Thank you for your review."
+  },
+  {
+   "author": "Luke D",
+   "author_photo": "https://lh3.googleusercontent.com/a/ACg8ocKFJfxHoXe9UZLsZm4XCFScFHA0XouhyvJAIURqDuss-xW0IA=s120-c-rp-mo-br100",
+   "stars": 5,
+   "text": "I can\u2019t speak highly enough of Moss Electrical and the team. The staff are incredibly knowledgeable and have been a massive help in making sure I choose the right products for the job. Having people who genuinely take the time to understand what you need makes all the difference.\n\nThey have an excellent range of products in stock and I\u2019ve always found their prices very competitive. What really sets Moss apart for me is the level of customer service and the quality of advice they provide.\n\nA special mention to Alex, who\u2019s a real credit to the company. An excellent team who clearly know their stuff. I wouldn\u2019t hesitate to recommend Moss Electrical to anyone. Five stars thoroughly deserved.",
+   "date_iso": "2026-12-22T09:51:51.630522Z",
+   "reply": "Thank you for your kind review, much appreciated. "
+  },
   {
    "author": "Kaiden Ashun",
    "author_photo": "https://lh3.googleusercontent.com/a/ACg8ocI9WnHz6xp_TXACq7UL2CgEWDU66aBtWbkfMVFzx1Kf1oYL7A=s120-c-rp-mo-br100",
@@ -382,31 +406,7 @@
    "text": "Shocking, very expensive went up the road to CEF and saved a ton of money \ud83d\ude4c stay well clear \ud83e\udd19",
    "date_iso": "2021-07-12T19:27:14.108394Z",
    "reply": null
-  },
-  {
-   "author": "Ya boi Fooksyboy",
-   "author_photo": "https://lh3.googleusercontent.com/a/ACg8ocKACgsZtQMClo2QR14vfW-c9-S8qpa_hV4EsgEuZneLxCxN7g=s120-c-rp-mo-br100",
-   "stars": 5,
-   "text": "i would highly recommend Moss Electrical SW, staff very helpful, couldn't do enough for me",
-   "date_iso": "2020-10-14T13:50:19.106859Z",
-   "reply": "Thanks very much, really appreciate the recommendation."
-  },
-  {
-   "author": "Nathan Williams",
-   "author_photo": "https://lh3.googleusercontent.com/a-/ALV-UjVjNyzalgJKUQAzv_4gB9Ig-6_LwWk-Tku6BMEgvPkctYZ9Y_As=s120-c-rp-mo-ba12-br100",
-   "stars": 5,
-   "text": "Great staff and very helpful. Great prices and great service.",
-   "date_iso": "2019-06-22T12:30:46.881770Z",
-   "reply": "Thanks Nathan, much appreciated. Glad we could help."
-  },
-  {
-   "author": "Lee Robottom",
-   "author_photo": "https://lh3.googleusercontent.com/a-/ALV-UjXgc9F_Kq1dkHcuxahMf279a6RnFKhWgl9CrE0ys5gMUvPHHHVgrw=s120-c-rp-mo-ba12-br100",
-   "stars": 3,
-   "text": "Rubbish",
-   "date_iso": "2016-04-21T20:17:16.761Z",
-   "reply": null
   }
  ],
- "updated": "2026-12-09T13:38:57+00:00"
+ "updated": "2026-12-23T11:33:01+00:00"
 }
